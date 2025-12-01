@@ -10,7 +10,7 @@ class Ball:
 
     def draw(self):
         # self.image.draw(self.x, self.y)
-        self.image.draw(500, 500)
+        self.image.draw(self.x - common.court.window_left, self.y - common.court.window_bottom)
 
     def update(self):
         pass
