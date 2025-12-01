@@ -9,4 +9,15 @@ class Ball:
         self.image = load_image('ball21x21.png')
 
     def draw(self):
-        self.image.draw(self.x, self.y)
+        # self.image.draw(self.x, self.y)
+        self.image.draw(500, 500)
+
+    def update(self):
+        pass
+
+    def get_bb(self):
+        return self.x - 10, self.y - 10, self.x + 10, self.y + 10
+
+    def handle_collision(self, group, other):
+        pass
+
