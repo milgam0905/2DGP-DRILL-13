@@ -1,6 +1,8 @@
 from pico2d import *
 import random
 import common
+import game_world
+
 
 class Ball:
     def __init__(self):
@@ -19,5 +21,6 @@ class Ball:
         return self.x - 10, self.y - 10, self.x + 10, self.y + 10
 
     def handle_collision(self, group, other):
-        pass
+        if group == 'boy:ball':
+            game_world.remove_object(self)
 
